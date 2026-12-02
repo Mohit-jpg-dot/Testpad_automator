@@ -73,12 +73,14 @@ COURSE_NAME = "Exact course name shown on Testpad"
 BROWSER = "CHROME"  # Use "FIREFOX" if you prefer Firefox
 HEADLESS_MODE = False
 SKIP_TUTORIALS = True
+ASSIGNMENTS_ROOT = "/path/to/your/course/Assignments"
 ```
 
 3. Run every code cell from top to bottom.
-4. Keep the browser window open and in the foreground.
+4. Keep the browser window open and in the foreground. After Learning Content finishes, the notebook opens the Assignments section, fills each unanswered coding question from `ASSIGNMENTS_ROOT`, and submits it.
 
 Saved solutions must be placed in `Testpad-Solutions/<Course Name>/`.
+Assignment solutions should be organized as `<Assignments Root>/<assignment number>. Assignment <assignment number>/<question number>. <question title>/<source file>`. The notebook skips already-completed assignment questions and stops with an error if a matching source file is missing or ambiguous.
 
 ### To download answers
 
