@@ -15,6 +15,14 @@ Testpad Automator helps you open Testpad courses in a browser and:
 
 ## 1. Download the project
 
+If you are on Windows, enable Git long paths once before cloning (some solution paths exceed 260 characters):
+
+```powershell
+git config --global core.longpaths true
+```
+
+Then clone the repository:
+
 ```sh
 git clone <your-github-repository-url>
 cd Testpad_automator
