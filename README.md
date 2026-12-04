@@ -78,17 +78,19 @@ Jupyter will open in your browser.
 
 ```python
 COURSE_NAME = "Exact course name shown on Testpad"
+ASSIGNMENTS_ROOT = os.path.join(
+    os.getcwd(), "Testpad-Solutions", f"{COURSE_NAME} - Assignments"
+)
 BROWSER = "CHROME"  # Use "FIREFOX" if you prefer Firefox
 HEADLESS_MODE = False
 SKIP_TUTORIALS = True
-ASSIGNMENTS_ROOT = "/path/to/your/course/Assignments"
 ```
 
 3. Run every code cell from top to bottom.
 4. Keep the browser window open and in the foreground. After Learning Content finishes, the notebook opens the Assignments section, fills each unanswered coding question from `ASSIGNMENTS_ROOT`, and submits it.
 
 Saved solutions must be placed in `Testpad-Solutions/<Course Name>/`.
-Assignment solutions should be organized as `<Assignments Root>/<assignment number>. Assignment <assignment number>/<question number>. <question title>/<source file>`. The notebook skips already-completed assignment questions and stops with an error if a matching source file is missing or ambiguous.
+By default, assignments are read from `Testpad-Solutions/<Course Name> - Assignments/`, relative to the project root. Start Jupyter from the project root for this default to work; set `ASSIGNMENTS_ROOT` to a different path if your folder is elsewhere. Assignment solutions should be organized as `<Assignments Root>/<assignment number>. Assignment <assignment number>/<question number>. <question title>/<source file>`. The notebook skips already-completed assignment questions and stops with an error if a matching source file is missing or ambiguous.
 
 ### To download answers
 
